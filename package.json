@@ -1,0 +1,9 @@
+{
+  "name": "motech-loan-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "حاسبة تمويل وتقسيط: القسط وجدول السداد وإجمالي الفوايد — في المتصفح.",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
